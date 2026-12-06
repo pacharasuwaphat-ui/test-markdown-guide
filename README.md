@@ -1,14 +1,4 @@
-## Bulleted lists
+## Code blocks
 
-**Bulleted lists** are created by adding a **`- `** or **`* `** in front
-of a line. For instance:
-
-`- Item 1  (or * Item 1)`  
-`- Item 2  (or * Item 2)`  
-`- ...`
-
-will render as:
-
-- Item 1
-- Item 2
-- ...
+* To render text as `inline code`, surround it with single backticks **\`**.
+* To render text as a code block, use triple backticks **\`\`\`**
