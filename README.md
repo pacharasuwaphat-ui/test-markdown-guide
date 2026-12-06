@@ -1,24 +1,14 @@
-## Bold and italic text
+## Bulleted lists
 
-* To render text **in bold**, surround it with `**` or `__`.
+**Bulleted lists** are created by adding a **`- `** or **`* `** in front
+of a line. For instance:
 
-  Example: `**this is important**` ---> **this is important**
+`- Item 1  (or * Item 1)`  
+`- Item 2  (or * Item 2)`  
+`- ...`
 
-* To render text _in italic_, surround it with `_` or `*`.
+will render as:
 
-  Example: `this is *really great*` ---> this is _really great_
-
-## Titles
-
-To create a title in markdown, add one (or more) `#` signs at the start
-of the line:
-* `#` = level 1 title (largest font).
-* `##` = level 2 title.
-* `###` = level 3 title.
-* `####` = level 4 title.
-* `#####` = level 5 title.
-* `######` = level 6 title (smallest font).
-
-Examples:
-### This is a level 3 title...
-##### This is a level 5 title...
+- Item 1
+- Item 2
+- ...
